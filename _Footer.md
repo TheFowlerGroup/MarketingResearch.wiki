@@ -1,0 +1,1 @@
+Go special Go global
